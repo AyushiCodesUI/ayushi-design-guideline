@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayushi Chandrakar design guideline</title>
+<meta name="claude:search" content="A brand and design guideline website for LinkedIn content by a product designer. It covers voice, colors, fonts, layout, post formats, illustration and icons, and includes a copyable brief to paste into any AI tool. Clean white layout with a bright blue accent, similar to a style guide or brand book.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Nunito:wght@400;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<style>
+/* layout: single column brand book, sticky top nav, soft rounded cards, no shadows */
+:root{--brand:#5573f8;--brand-strong:#3550e0;--brand-deep:#141b4d;--brand-soft:#dde3ff;--brand-tint:#eef1ff;--surface:#fff;--alt:#f4f4f5;--ink:#0a0a0a;--muted:#52525b;--line:#e4e4e7;
+--display:"DM Sans",system-ui,sans-serif;--body:"Nunito",system-ui,sans-serif;--script:"Petit Formal Script",cursive;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--brand-strong:#8fa4ff;--brand-soft:#2a356f;--brand-tint:#1a2147;--surface:#0a0a0a;--alt:#17171a;--ink:#fafafa;--muted:#a1a1aa;--line:#2a2a2e;color-scheme:dark}}
+:root[data-theme="dark"]{--brand-strong:#8fa4ff;--brand-soft:#2a356f;--brand-tint:#1a2147;--surface:#0a0a0a;--alt:#17171a;--ink:#fafafa;--muted:#a1a1aa;--line:#2a2a2e;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);font:400 17px/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+a{color:var(--brand-strong)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav b{font:700 15px var(--display);margin-right:12px;white-space:nowrap}
+nav a{font:600 14px var(--display);text-decoration:none;color:var(--muted);padding:6px 12px;border-radius:999px;white-space:nowrap}
+nav a:hover{background:var(--brand-tint);color:var(--ink)}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+</style>
+<nav><div class="wrap"><b>Ayushi Chandrakar</b><a href="#ai">AI brief</a><a href="#voice">Voice</a><a href="#color">Color</a><a href="#type">Type</a><a href="#formats">Post formats</a><a href="#illustration">Illustration</a><a href="#icons">Icons</a></div></nav>
+
+<style>
+.hero{padding:72px 0 48px}
+.label{font:600 12px/16px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--brand-strong);margin:0 0 16px}
+.hero h1{font-size:clamp(44px,8vw,84px);line-height:.98;letter-spacing:-.025em;font-weight:700;max-width:12ch}
+.script{font-family:var(--script);font-weight:400;letter-spacing:0;color:var(--brand)}
+.hero p.lead{font-size:20px;max-width:56ch;color:var(--muted);margin:24px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chip{font:600 13px var(--display);padding:6px 14px;border-radius:999px;background:var(--brand-tint);color:var(--ink)}
+</style>
+<header class="hero"><div class="wrap">
+<p class="label">Design guideline</p>
+<h1>Design, <span class="script">simply</span>.</h1>
+<p class="lead">How Ayushi Chandrakar's LinkedIn posts sound and look. Written for people and for AI tools: paste the brief below into ChatGPT, Gemini, Claude or any image or copy tool and it will follow the same style.</p>
+<div class="chips"><span class="chip">Product designer, UI/UX and AI UX</span><span class="chip">Global English</span><span class="chip">Founders, senior designers, beginners</span></div>
+</div></header>
+
+<style>
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.015em;margin-bottom:12px}
+section>.wrap>p.intro{max-width:62ch;color:var(--muted);margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{border:1px solid var(--line);border-radius:24px;padding:24px;background:var(--surface);min-width:0}
+.card.tint{background:var(--brand-tint);border-color:transparent}
+.card h3{font-size:20px;line-height:1.3;margin-bottom:8px}
+.card p{margin:0 0 8px}.card p:last-child{margin:0}
+.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
+.btn{font:700 16px var(--display);border:0;border-radius:12px;padding:14px 22px;background:var(--brand-strong);color:#fff;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px}
+.status{font:600 14px var(--display);color:var(--muted)}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font:400 14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--alt);border-radius:24px;padding:24px;max-height:420px;overflow:auto;border:1px solid var(--line)}
+</style>
+<section id="ai"><div class="wrap">
+<p class="label">Start here</p>
+<h2>Brief for AI tools</h2>
+<p class="intro">Copy this once and paste it at the start of a chat, before you ask for a post, a graphic or an illustration. It holds every rule on this page in plain text.</p>
+<div class="row"><button class="btn" id="copy" type="button">Copy brief</button><span class="status" id="status" role="status"></span></div>
+<pre id="brief" tabindex="0"># Ayushi Chandrakar: LinkedIn brand and design brief
+
+Use this brief to write copy or create graphics, slides and illustrations for Ayushi Chandrakar. Follow it exactly. When something is not covered, choose the simpler, cleaner option.
+
+## Who she is
+Ayushi Chandrakar is a Lead Product Designer (UI/UX and AI UX) working on SaaS web and mobile products. She posts on LinkedIn in English for a global design and product community.
+
+## Audiences and content pillars
+- Founders: case studies built only from her own research (problem, research, insight, design direction, takeaway).
+- Senior designers: AI UX and AI product design knowledge (patterns, trade-offs, examples).
+- Beginner designers: design principles, UX laws and basics, explained simply.
+Hard rule: never use or mention data, screens, metrics, client names or project details from any employer or client (including Magure). Never invent numbers or results.
+
+## Voice
+Professional, modern, easy to understand.
+- Plain words, short sentences (under about 20 words), no idioms or slang, global English.
+- One idea per post. Show a real situation or example first, then name the principle. Define jargon once.
+- First person, confident, not loud. No hype or clickbait.
+- Hook in the first two lines. Short paragraphs (1 to 3 lines). End with one takeaway or one question.
+- Emoji: rare, never as bullets.
+
+## Color
+- Primary brand blue: #5573F8 (fills, large text 24px+, icons).
+- Brand blue for small text, links and buttons with white text: #3550E0 (light mode), #8FA4FF (dark mode).
+- Deep blue (dark slides): #141B4D. Soft tint: #DDE3FF. Lightest tint: #EEF1FF.
+- Neutrals: black #0A0A0A, white #FFFFFF, light panel #F4F4F5, muted text #52525B, line #E4E4E7.
+- White text on #5573F8 is only 4.04:1: use it only at 24px and larger.
+- Use only black, white and the blue family. No other hues.
+
+## Typography
+- Headlines: DM Sans, bold (600 to 700), tight tracking.
+- Body and captions: Nunito.
+- Decorative accent: Petit Formal Script. Use it for ONE word or short phrase per post, at 28px or larger. Never in body copy, captions or whole headlines. If the design works without it, leave it out.
+- Small uppercase labels: DM Sans 600, 12px, wide letter spacing (CASE STUDY, UX LAW, AI UX).
+- Canvas 1080 px wide: title 56 to 80px, heading 56px, body at least 32 to 36px.
+
+## Layout and shape
+- Generous white space. Keep at least 64px from every edge of a 1080 px canvas.
+- Rounded corners: 12px buttons, 24px cards, pills for tags. Soft shapes, no sharp boxes.
+- No drop shadows, no gradients.
+- Backgrounds: white (default), brand blue (emphasis, large white text only), deep blue or black (dark slides), lightest tint (callouts).
+
+## Post formats (mix them, not always a carousel)
+- Static post, 1080x1350 (4:5) or 1080x1080: one headline, one illustration or icon, name and a small label. Use for one principle, UX law, quote, research finding or before and after.
+- Text post: hook, short paragraphs, one takeaway, optional single image.
+- Carousel, 1080x1350: only when the idea needs a sequence (process or research story). Cover with label and title, one idea per slide, last slide with takeaway and name. As few slides as the idea needs.
+- Roughly as many static and text posts as carousels.
+
+## Illustration (two families, one per post)
+1. Hand-drawn line style (signature): black ink with a visible hand-drawn wobble, big solid black fills (clothes, hair, objects), small spark, motion and scribble marks, friendly slightly quirky characters of varied appearance, white or light background. One spot colour only: brand blue #5573F8 on two or three shapes. Use for people, stories, case studies, beginner explanations.
+2. Professional 2D or 3D: clean and polished, any sub-style, limited to black, white and the blue family. 2D uses flat solid fills with consistent rounded corners. 3D uses soft matte objects, one light direction, blue as main material, plain ground. Use for covers, AI UX concepts, frameworks and diagrams.
+Do not mix the two families in one post. One idea per illustration. Avoid handshakes, light bulbs and gradient blobs.
+
+## Icons
+Material Symbols, Rounded style, weight 400, fill 0 (filled only for selected state), grade 0, optical size 24. Black by default, brand blue for the one icon that matters. 24px standard, larger on slides. One icon style only.
+
+## Accessibility
+Small text 4.5:1 contrast or better, large text 3:1. Never use colour alone to carry meaning. Write alt text for images.
+</pre>
+</div></section>
+
+<section id="voice"><div class="wrap">
+<p class="label">Voice</p>
+<h2>Professional, modern, easy to understand</h2>
+<p class="intro">A founder, a senior designer and a beginner should all finish a post knowing one new thing. Plain words, global English, no hype.</p>
+<div class="grid">
+<div class="card"><h3>Founders</h3><p>Case studies from her own research: problem, research, insight, design direction, takeaway. Direct and outcome-focused, little jargon.</p></div>
+<div class="card"><h3>Senior designers</h3><p>AI UX and AI product design. Peer to peer: patterns, trade-offs, edge cases.</p></div>
+<div class="card"><h3>Beginner designers</h3><p>Design principles and UX laws. Warm and step by step: concept, example, takeaway.</p></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<div class="card tint"><h3>Do</h3><ul><li>Short sentences, under about 20 words</li><li>One idea per post</li><li>Show an example, then name the principle</li><li>Hook in the first two lines</li><li>End with one takeaway or question</li></ul></div>
+<div class="card"><h3>Don't</h3><ul><li>Idioms, slang or jargon without a definition</li><li>Hype words and clickbait</li><li>Invented numbers or results</li><li>Emoji as bullets</li></ul></div>
+<div class="card"><h3>Hard rule</h3><p>Never share data, screens, metrics or project details from an employer or client, including Magure. Case studies come only from her own research.</p></div>
+</div>
+</div></section>
+
+<style>
+.sw{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.sw div{border-radius:24px;padding:20px;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
+.sw b{font:700 16px var(--display)}.sw span{font:500 14px ui-monospace,Menlo,monospace}
+.sw small{font:400 13px/1.35 var(--body);margin-top:4px;opacity:.9}
+</style>
+<section id="color"><div class="wrap">
+<p class="label">Color</p>
+<h2>One blue, black and white</h2>
+<p class="intro">Black and white do the work. Blue points at what matters. White text on the main blue is only 4.04:1, so use it at 24px and larger; for smaller text and buttons use the strong blue.</p>
+<div class="sw">
+<div style="background:#5573f8;color:#fff"><b>Brand</b><span>#5573F8</span><small>Fills, large text, icons</small></div>
+<div style="background:#3550e0;color:#fff"><b>Brand strong</b><span>#3550E0</span><small>Small text, links, buttons (#8FA4FF in dark mode)</small></div>
+<div style="background:#141b4d;color:#fff"><b>Brand deep</b><span>#141B4D</span><small>Dark slides</small></div>
+<div style="background:#dde3ff;color:#0a0a0a"><b>Soft</b><span>#DDE3FF</span><small>Highlights, chips</small></div>
+<div style="background:#eef1ff;color:#0a0a0a"><b>Tint</b><span>#EEF1FF</span><small>Callouts</small></div>
+<div style="background:#0a0a0a;color:#fff"><b>Black</b><span>#0A0A0A</span><small>Text and dark ground</small></div>
+<div style="background:#ffffff;color:#0a0a0a"><b>White</b><span>#FFFFFF</span><small>Default ground</small></div>
+<div style="background:#f4f4f5;color:#0a0a0a"><b>Panel</b><span>#F4F4F5</span><small>Neutral panels; muted text #52525B</small></div>
+</div>
+</div></section>
+
+<style>
+.spec{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.big{font:700 56px/1 var(--display);letter-spacing:-.02em;margin:8px 0 12px}
+.big.n{font-family:var(--body);font-weight:400}.big.s{font-family:var(--script);font-weight:400;font-size:52px;color:var(--brand)}
+.meta{font:600 13px var(--display);color:var(--muted)}
+</style>
+<section id="type"><div class="wrap">
+<p class="label">Typography</p>
+<h2>Two working fonts, one decorative</h2>
+<p class="intro">Petit Formal Script is a sophisticated decorative face. Use it for one word or short phrase per post, 28px or larger, only where the eye should stop. If the post works without it, leave it out.</p>
+<div class="spec">
+<div class="card"><p class="meta">DM SANS, 600 to 700</p><div class="big">Aa</div><p>Headlines, labels, numbers on slides. Tight tracking on large sizes.</p></div>
+<div class="card"><p class="meta">NUNITO, 400 to 700</p><div class="big n">Aa</div><p>Body text, captions, longer reading. On a 1080 px canvas, never smaller than 32 px.</p></div>
+<div class="card tint"><p class="meta">PETIT FORMAL SCRIPT, accent only</p><div class="big s">Simply</div><p>One accent per post. Never in body copy, captions or whole headlines.</p></div>
+</div>
+</div></section>
+
+<style>
+.pf{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));align-items:start}
+.post{aspect-ratio:4/5;border-radius:24px;padding:7%;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);overflow:hidden;min-width:0}
+.post .t{font:700 clamp(24px,4vw,34px)/1.05 var(--display);letter-spacing:-.02em}
+.post .tag{font:600 11px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.post .nm{font:600 12px var(--display)}
+.post .art{flex:1;display:flex;align-items:center;justify-content:center}
+.cap{font:600 14px var(--display);margin:10px 0 2px}.cap+p{margin:0;color:var(--muted);font-size:15px}
+.dot{width:56%;aspect-ratio:1;border-radius:50%;background:var(--brand)}
+.pill{display:inline-block;border-radius:999px;background:var(--brand);height:28px;width:64%;margin:5px 0}
+.strip{display:flex;gap:12px}.strip .post{flex:1;aspect-ratio:4/5;padding:9%}
+</style>
+<section id="formats"><div class="wrap">
+<p class="label">Post formats</p>
+<h2>Not always a carousel</h2>
+<p class="intro">Choose the format by the idea. One principle, quote or finding is a static post. A process or research story that needs sequence is a carousel. Mix them across the week, with about as many static and text posts as carousels.</p>
+<div class="pf">
+<div><div class="post" style="background:var(--surface)"><span class="tag" style="color:var(--brand-strong)">UX law</span><div class="art"><span class="dot"></span></div><div><div class="t">Fewer choices, faster <span class="script" style="font-size:1.15em">decisions</span></div><div class="nm" style="margin-top:10px;color:var(--muted)">Ayushi Chandrakar</div></div></div><p class="cap">Static post</p><p>1080x1350 or 1080x1080. One headline, one visual, one accent.</p></div>
+<div><div class="post" style="background:var(--brand);color:#fff;border-color:var(--brand)"><span class="tag">Research finding</span><div class="art"><div class="t" style="font-size:clamp(56px,10vw,88px)">3 of 5</div></div><div><div class="t" style="font-size:clamp(20px,3vw,26px)">users missed the main action</div><div class="nm" style="margin-top:10px">Ayushi Chandrakar</div></div></div><p class="cap">Static post, big number</p><p>Large white text on brand blue (24px and up only). Use only real numbers from her own research.</p></div>
+<div><div class="strip"><div class="post" style="background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)"><span class="tag" style="color:#8fa4ff">Case study</span><div class="t" style="font-size:clamp(18px,2.6vw,26px)">How I researched it</div></div><div class="post" style="background:var(--surface)"><span class="tag" style="color:var(--brand-strong)">02</span><div class="t" style="font-size:clamp(16px,2.3vw,22px)">One idea per slide</div></div></div><p class="cap">Carousel</p><p>1080x1350. Cover with label and title, one idea per slide, last slide with the takeaway and name. Only when the idea needs sequence.</p></div>
+</div>
+<div class="grid" style="margin-top:24px">
+<div class="card"><h3>Layout rules</h3><ul><li>64px minimum margin on a 1080px canvas</li><li>Corners: 12px buttons, 24px cards, pills for tags</li><li>No drop shadows, no gradients</li></ul></div>
+<div class="card"><h3>Backgrounds</h3><ul><li>White: default</li><li>Brand blue: emphasis, large white text only</li><li>Deep blue or black: dark slides</li><li>Lightest tint: callouts</li></ul></div>
+<div class="card"><h3>Text post</h3><ul><li>Hook in the first two lines</li><li>Paragraphs of one to three lines</li><li>One takeaway, optional single image</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+</style>
+<section id="illustration"><div class="wrap">
+<p class="label">Illustration</p>
+<h2>Hand-drawn first, polished when needed</h2>
+<p class="intro">Two families. Use one per post, never both. Both stay inside black, white and the blue family.</p>
+<div class="two">
+<div class="card tint"><h3>1. Hand-drawn line (signature)</h3>
+<p>Black ink with a visible hand-drawn wobble and big solid black fills for clothes, hair and objects. Small spark, motion and scribble marks. Friendly, slightly quirky characters of varied appearance. White or light ground.</p>
+<p><b>One spot color:</b> brand blue #5573F8 on two or three shapes only.</p>
+<p>Use for people, stories, case studies and beginner explanations.</p>
+<div class="tags"><span class="chip" style="background:var(--surface)">Ink line</span><span class="chip" style="background:var(--surface)">Solid black fills</span><span class="chip" style="background:var(--surface)">One blue accent</span></div></div>
+<div class="card"><h3>2. Professional 2D or 3D</h3>
+<p>Clean and polished, any sub-style. 2D uses flat solid fills with consistent rounded corners. 3D uses soft matte objects, one light direction, blue as the main material and a plain ground.</p>
+<p>Use for covers, AI UX concepts, frameworks and diagrams.</p>
+<div class="tags"><span class="chip">Flat 2D</span><span class="chip">Matte 3D</span><span class="chip">Black, white, blue</span></div></div>
+</div>
+<div class="card" style="margin-top:16px"><h3>Avoid</h3><p>Handshakes, generic light bulbs, gradient blobs, extra colors, and more than one idea per illustration.</p></div>
+</div></section>
+
+<style>
+.ic{font:700 15px var(--display)}
+.ic span.m{display:inline-flex;width:56px;height:56px;border-radius:12px;background:var(--brand-tint);align-items:center;justify-content:center;font-size:28px;font-family:"Material Symbols Rounded";font-weight:400;font-style:normal;line-height:1;margin:0 8px 8px 0;font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;color:var(--ink);-webkit-font-feature-settings:'liga';font-feature-settings:'liga'}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet">
+<section id="icons"><div class="wrap">
+<p class="label">Icons</p>
+<h2>Material Symbols, Rounded</h2>
+<p class="intro">Weight 400, fill 0, grade 0, optical size 24. Black by default, brand blue for the one icon that matters. 24px standard, larger on slides. One style only.</p>
+<div class="card"><div aria-hidden="true"><span class="m ic">lightbulb</span><span class="m ic">psychology</span><span class="m ic">auto_awesome</span><span class="m ic">trending_up</span><span class="m ic">groups</span><span class="m ic">school</span><span class="m ic">check_circle</span><span class="m ic">arrow_forward</span></div>
+<p style="margin-top:8px;color:var(--muted)">Starter set: lightbulb, psychology, auto_awesome, trending_up, groups, school, check_circle, arrow_forward.</p></div>
+</div></section>
+<style>footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--muted);font-size:15px}</style>
+<footer><div class="wrap">Small text needs 4.5:1 contrast, large text 3:1. Never use color alone to carry meaning, and write alt text for images.</div></footer>
+<script>
+(function(){
+var b=document.getElementById('copy'),s=document.getElementById('status'),p=document.getElementById('brief');
+function sel(){var r=document.createRange();r.selectNodeContents(p);var x=window.getSelection();x.removeAllRanges();x.addRange(r)}
+b.addEventListener('click',function(){
+  var t=p.textContent;
+  var done=function(){s.textContent='Copied. Paste it into your AI chat.'};
+  var fail=function(){sel();s.textContent='Text selected. Press Ctrl+C or Cmd+C to copy.'};
+  try{navigator.clipboard.writeText(t).then(done,fail)}catch(e){fail()}
+});
+})();
+</script>
+</body>
+</html>
